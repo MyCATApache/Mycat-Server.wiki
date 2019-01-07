@@ -1,1 +1,1 @@
-Welcome to the Mycat-Server wiki!
+Welcome to the Mycat-Service wiki!
